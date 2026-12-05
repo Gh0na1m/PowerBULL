@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="powerbull logo.png" alt="Project Logo" width="1000">
+</p>
+
 # PowerBULL Egypt — Brand & Marketing Project
 
 Official brand and marketing workspace for **PowerBULL Egypt**, an Egyptian automotive chemicals and car-care brand. The repository is intended to hold brand identity material, product information, marketing campaigns, creative assets, and PowerBULL HUB initiatives.
