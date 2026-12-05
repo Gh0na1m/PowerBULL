@@ -6,7 +6,7 @@
 
 Official brand and marketing workspace for **PowerBULL Egypt**, an Egyptian automotive chemicals and car-care brand. The repository is intended to hold brand identity material, product information, marketing campaigns, creative assets, and PowerBULL HUB initiatives.
 
-> **Repository status:** Initial setup. As of the first commit, this repository contains only this `README.md`. The folders described under [Planned Repository Structure](#planned-repository-structure) are proposed and **do not exist yet**.
+> **Repository status:** Initial setup. The folder structure is in place, and each folder holds only a `README.md` that describes what belongs there. No content has been added yet.
 
 ---
 
@@ -17,7 +17,6 @@ Official brand and marketing workspace for **PowerBULL Egypt**, an Egyptian auto
 - [About the Brand](#about-the-brand)
 - [Product Categories](#product-categories)
 - [Repository Structure](#repository-structure)
-- [Planned Repository Structure](#planned-repository-structure)
 - [Getting Started](#getting-started)
 - [Contribution Guidelines](#contribution-guidelines)
 - [Team](#team)
@@ -68,17 +67,6 @@ PowerBULL products are distributed through the HUB, an online store, and authori
 
 ## Repository Structure
 
-Current contents:
-
-```text
-PowerBULL/
-└── README.md
-```
-
-## Planned Repository Structure
-
-> **Proposed only.** None of these folders exist yet. Adjust as needed.
-
 ```text
 PowerBULL/
 ├── brand/          # Logo files, colour palette, typography, brand guidelines
@@ -90,6 +78,8 @@ PowerBULL/
 ├── hub/            # PowerBULL HUB materials and initiatives
 └── README.md
 ```
+
+Each folder has its own `README.md` with its contents, naming conventions, and rules.
 
 ## Getting Started
 
